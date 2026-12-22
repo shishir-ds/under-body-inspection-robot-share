@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2300 1360" font-family="Arial, Helvetica, sans-serif"><defs><marker id="ah" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#455a64"/></marker></defs><rect width="2300" height="1360" fill="#ffffff"/><text x="30" y="40" font-size="26" fill="#111" text-anchor="start" font-weight="700">Under-vehicle inspection robot: working pipeline (what runs on the robot)</text>
+<text x="30" y="64" font-size="13" fill="#555" text-anchor="start" font-weight="400">Engine is OFF during inspection, so thermal camera and ultrasound mic are not fitted (deferred). Safety and motion are always on the robot; the VLM runs on the robot, with the cloud only as an optional helper.</text>
+<rect x="30" y="82" width="18" height="18" rx="4" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="56" y="96" font-size="13" fill="#333" text-anchor="start" font-weight="400">built / measured</text>
+<rect x="260" y="82" width="18" height="18" rx="4" fill="#fff8e1" stroke="#f9a825" stroke-width="2"/>
+<text x="286" y="96" font-size="13" fill="#333" text-anchor="start" font-weight="400">partly tested</text>
+<rect x="490" y="82" width="18" height="18" rx="4" fill="#f1f3f4" stroke="#78909c" stroke-width="2"/>
+<text x="516" y="96" font-size="13" fill="#333" text-anchor="start" font-weight="400">planned</text>
+<rect x="720" y="82" width="18" height="18" rx="4" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+<text x="746" y="96" font-size="13" fill="#333" text-anchor="start" font-weight="400">cloud (optional)</text>
+<rect x="950" y="82" width="18" height="18" rx="4" fill="#ffebee" stroke="#c62828" stroke-width="2"/>
+<text x="976" y="96" font-size="13" fill="#333" text-anchor="start" font-weight="400">safety, always on</text>
+<rect x="30" y="150" width="2240" height="150" rx="14" fill="none" stroke="#37474f" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="44" y="142" font-size="15" fill="#37474f" text-anchor="start" font-weight="700">1. Sensors on the robot</text>
+<rect x="46" y="168" width="262" height="118" rx="9" fill="#eceff1" stroke="#37474f" stroke-width="2"/>
+<text x="57" y="190" font-size="15" fill="#111" text-anchor="start" font-weight="700">Head RGB camera</text>
+<text x="57" y="210" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">+ LED ring light</text>
+<text x="57" y="227" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">main defect sensor</text>
+<rect x="323" y="168" width="262" height="118" rx="9" fill="#eceff1" stroke="#37474f" stroke-width="2"/>
+<text x="334" y="190" font-size="15" fill="#111" text-anchor="start" font-weight="700">Multi-zone ToF 8x8</text>
+<text x="334" y="210" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">stand-off distance,</text>
+<text x="334" y="227" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">local depth</text>
+<rect x="563" y="174" width="18" height="17" rx="8" fill="#37474f"/>
+<text x="567" y="186.5" font-size="11" fill="#fff" text-anchor="start" font-weight="700">v5</text>
+<rect x="600" y="168" width="262" height="118" rx="9" fill="#eceff1" stroke="#37474f" stroke-width="2"/>
+<text x="611" y="190" font-size="15" fill="#111" text-anchor="start" font-weight="700">Thickness probe</text>
+<text x="611" y="210" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">ultrasonic, contact,</text>
+<text x="611" y="227" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">on a gimbal</text>
+<rect x="877" y="168" width="262" height="118" rx="9" fill="#eceff1" stroke="#37474f" stroke-width="2"/>
+<text x="888" y="190" font-size="15" fill="#111" text-anchor="start" font-weight="700">Front camera</text>
+<text x="888" y="210" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">driving, obstacles,</text>
+<text x="888" y="227" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">car wheels</text>
+<rect x="1154" y="168" width="262" height="118" rx="9" fill="#eceff1" stroke="#37474f" stroke-width="2"/>
+<text x="1165" y="190" font-size="15" fill="#111" text-anchor="start" font-weight="700">2 upward cameras</text>
+<text x="1165" y="210" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">stereo pair: depth,</text>
+<text x="1165" y="227" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">visual odometry</text>
+<rect x="1431" y="168" width="262" height="118" rx="9" fill="#eceff1" stroke="#37474f" stroke-width="2"/>
+<text x="1442" y="190" font-size="15" fill="#111" text-anchor="start" font-weight="700">IMU</text>
+<text x="1442" y="210" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">tilt, bumps,</text>
+<text x="1442" y="227" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">100+ Hz</text>
+<rect x="1708" y="168" width="262" height="118" rx="9" fill="#eceff1" stroke="#37474f" stroke-width="2"/>
+<text x="1719" y="190" font-size="15" fill="#111" text-anchor="start" font-weight="700">Encoders</text>
+<text x="1719" y="210" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">wheels (odometry)</text>
+<text x="1719" y="227" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">and every joint</text>
+<rect x="1985" y="168" width="262" height="118" rx="9" fill="#eceff1" stroke="#37474f" stroke-width="2"/>
+<text x="1996" y="190" font-size="15" fill="#111" text-anchor="start" font-weight="700">6 proximity ToF</text>
+<text x="1996" y="210" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">on boom and elbow:</text>
+<text x="1996" y="227" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">live collision backstop</text>
+<rect x="2225" y="174" width="18" height="17" rx="8" fill="#37474f"/>
+<text x="2229" y="186.5" font-size="11" fill="#fff" text-anchor="start" font-weight="700">v5</text>
+<rect x="30" y="345" width="2240" height="150" rx="14" fill="none" stroke="#c62828" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="44" y="337" font-size="15" fill="#c62828" text-anchor="start" font-weight="700">2. Always on, for the whole inspection</text>
+<rect x="46" y="363" width="430" height="118" rx="9" fill="#ffebee" stroke="#c62828" stroke-width="2"/>
+<text x="57" y="385" font-size="15" fill="#111" text-anchor="start" font-weight="700">Safety monitor</text>
+<text x="57" y="405" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">hard stop: too close, stall, tilt, bump</text>
+<text x="57" y="422" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">overrides every stage</text>
+<text x="57" y="439" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">STM32 MCU (real time)</text>
+<rect x="492" y="363" width="430" height="118" rx="9" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="503" y="385" font-size="15" fill="#111" text-anchor="start" font-weight="700">Self-collision check</text>
+<text x="503" y="405" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">blocks arm poses that hit the robot</text>
+<text x="503" y="422" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">joint encoders + geometry</text>
+<text x="503" y="439" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">our code</text>
+<rect x="938" y="363" width="430" height="118" rx="9" fill="#f1f3f4" stroke="#78909c" stroke-width="2"/>
+<text x="949" y="385" font-size="15" fill="#111" text-anchor="start" font-weight="700">Localisation</text>
+<text x="949" y="405" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">robot pose in the car frame</text>
+<text x="949" y="422" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">wheel odometry + IMU + visual odometry</text>
+<text x="949" y="439" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">EKF</text>
+<rect x="1384" y="363" width="430" height="118" rx="9" fill="#f1f3f4" stroke="#78909c" stroke-width="2"/>
+<text x="1395" y="385" font-size="15" fill="#111" text-anchor="start" font-weight="700">Mapping</text>
+<text x="1395" y="405" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">3D map of the underbody, free space</text>
+<text x="1395" y="422" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">stereo + head views + ToF</text>
+<text x="1395" y="439" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">nvblox (needs a Qualcomm alternative)</text>
+<rect x="1830" y="363" width="430" height="118" rx="9" fill="#f1f3f4" stroke="#78909c" stroke-width="2"/>
+<text x="1841" y="385" font-size="15" fill="#111" text-anchor="start" font-weight="700">Recorder + health</text>
+<text x="1841" y="405" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">every sensor with pose, time-stamped</text>
+<text x="1841" y="422" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">battery, temperature, link</text>
+<text x="1841" y="439" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">ROS 2 bag</text>
+<line x1="1150" y1="300" x2="1150" y2="345" stroke="#78909c" stroke-width="2.2" marker-end="url(#ah)"/>
+<text x="1156.0" y="316.5" font-size="11.5" fill="#78909c" text-anchor="start" font-weight="400">sensor data feeds all five</text>
+<rect x="30" y="530" width="2240" height="56" rx="9" fill="#fff8e1" stroke="#f9a825" stroke-width="2"/>
+<text x="41" y="552" font-size="16" fill="#111" text-anchor="start" font-weight="700">Mission controller (state machine, our code): stage 0 -&gt; 9, loops back from 8 to 4 at most twice per candidate</text>
+<rect x="30" y="625" width="2240" height="270" rx="14" fill="none" stroke="#2e7d32" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="44" y="617" font-size="15" fill="#2e7d32" text-anchor="start" font-weight="700">3. Inspection stages, part 1: get under the car and understand it</text>
+<rect x="46" y="645" width="430" height="128" rx="9" fill="#fff8e1" stroke="#f9a825" stroke-width="2"/>
+<text x="57" y="667" font-size="15" fill="#111" text-anchor="start" font-weight="700">0. Start-up + self-test</text>
+<text x="57" y="687" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">joint sweep, sensor checks, probe on</text>
+<text x="57" y="704" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">test block; car make / model</text>
+<text x="57" y="721" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">our code</text>
+<rect x="492" y="645" width="430" height="128" rx="9" fill="#f1f3f4" stroke="#78909c" stroke-width="2"/>
+<text x="503" y="667" font-size="15" fill="#111" text-anchor="start" font-weight="700">1. Drive under, set car frame</text>
+<text x="503" y="687" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">clearance check (&gt;= 95 mm), drive in,</text>
+<text x="503" y="704" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">find wheels, set car frame</text>
+<text x="503" y="721" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">Nav2 + wheel finder</text>
+<rect x="938" y="645" width="430" height="128" rx="9" fill="#fff8e1" stroke="#f9a825" stroke-width="2"/>
+<text x="949" y="667" font-size="15" fill="#111" text-anchor="start" font-weight="700">2. Overview sweep</text>
+<text x="949" y="687" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">fixed pattern, photo every 30-40 cm,</text>
+<text x="949" y="704" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">60 % overlap, builds the 3D map</text>
+<text x="949" y="721" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">scripted poses (sim tour)</text>
+<rect x="1384" y="645" width="430" height="128" rx="9" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="1395" y="667" font-size="15" fill="#111" text-anchor="start" font-weight="700">3. Understand the car</text>
+<text x="1395" y="687" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">fine-tuned VLM: which defects per photo (boxes planned);</text>
+<text x="1395" y="704" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">geometry checks; merge duplicates; part map</text>
+<text x="1395" y="721" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">Cosmos-Reason2-2B, local</text>
+<rect x="1830" y="645" width="430" height="128" rx="9" fill="#f1f3f4" stroke="#78909c" stroke-width="2"/>
+<text x="1841" y="667" font-size="15" fill="#111" text-anchor="start" font-weight="700">4. Plan close-ups</text>
+<text x="1841" y="687" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">medium-confidence candidates, must-check</text>
+<text x="1841" y="704" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">parts, unseen surfaces; distance / angle</text>
+<text x="1841" y="721" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">coverage planner + cuMotion</text>
+<line x1="476" y1="709" x2="492" y2="709" stroke="#455a64" stroke-width="2.2" marker-end="url(#ah)"/>
+<line x1="922" y1="709" x2="938" y2="709" stroke="#455a64" stroke-width="2.2" marker-end="url(#ah)"/>
+<line x1="1368" y1="709" x2="1384" y2="709" stroke="#455a64" stroke-width="2.2" marker-end="url(#ah)"/>
+<line x1="1814" y1="709" x2="1830" y2="709" stroke="#455a64" stroke-width="2.2" marker-end="url(#ah)"/>
+<text x="46" y="806" font-size="13" fill="#2e7d32" text-anchor="start" font-weight="700">Stage 3 (proven on photos): fine-tuned model recall 0.78, 0 of 20 healthy false alarms; about 0.6-1.7 s per photo. Gemini Flash scores 0.81.</text>
+<text x="46" y="828" font-size="12.5" fill="#1565c0" text-anchor="start" font-weight="400">Low-confidence photos can be sent to Gemini in the cloud, if the link is up and the customer allows images to leave the site; otherwise they go to 'needs a person'.</text>
+<rect x="30" y="925" width="2240" height="170" rx="14" fill="none" stroke="#2e7d32" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="44" y="917" font-size="15" fill="#2e7d32" text-anchor="start" font-weight="700">4. Inspection stages, part 2: look closer, judge, decide</text>
+<rect x="46" y="945" width="430" height="128" rx="9" fill="#f1f3f4" stroke="#78909c" stroke-width="2"/>
+<text x="57" y="967" font-size="15" fill="#111" text-anchor="start" font-weight="700">5. Move + capture (guarded)</text>
+<text x="57" y="987" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">base moves, arm path avoids the map;</text>
+<text x="57" y="1004" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">last cm: slow move that stops on the ToF</text>
+<text x="57" y="1021" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">Nav2 + cuMotion</text>
+<rect x="492" y="945" width="430" height="128" rx="9" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="503" y="967" font-size="15" fill="#111" text-anchor="start" font-weight="700">6. Judge each close-up</text>
+<text x="503" y="987" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">VLM on RGB + sensor facts as text</text>
+<text x="503" y="1004" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">(ToF distance / angle); left-right pairs</text>
+<text x="503" y="1021" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">fine-tuned VLM + rules</text>
+<rect x="938" y="945" width="430" height="128" rx="9" fill="#fff8e1" stroke="#f9a825" stroke-width="2"/>
+<text x="949" y="967" font-size="15" fill="#111" text-anchor="start" font-weight="700">7. Contact measurement</text>
+<text x="949" y="987" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">only on confirmed rust: probe on rust AND</text>
+<text x="949" y="1004" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">on a clean spot (local reference)</text>
+<text x="949" y="1021" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">probe routine</text>
+<rect x="1384" y="945" width="430" height="128" rx="9" fill="#f1f3f4" stroke="#78909c" stroke-width="2"/>
+<text x="1395" y="967" font-size="15" fill="#111" text-anchor="start" font-weight="700">8. Decide</text>
+<text x="1395" y="987" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">high confidence: accept; medium: look again</text>
+<text x="1395" y="1004" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">(max 2); unclear: needs a person</text>
+<text x="1395" y="1021" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">rules (our code)</text>
+<rect x="1830" y="945" width="430" height="128" rx="9" fill="#fff8e1" stroke="#f9a825" stroke-width="2"/>
+<text x="1841" y="967" font-size="15" fill="#111" text-anchor="start" font-weight="700">9. Leave + report</text>
+<text x="1841" y="987" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">fold arm, drive out; findings on 3D map,</text>
+<text x="1841" y="1004" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">photos, thickness, coverage, per-finding text</text>
+<text x="1841" y="1021" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">report builder</text>
+<line x1="476" y1="1009" x2="492" y2="1009" stroke="#455a64" stroke-width="2.2" marker-end="url(#ah)"/>
+<line x1="922" y1="1009" x2="938" y2="1009" stroke="#455a64" stroke-width="2.2" marker-end="url(#ah)"/>
+<line x1="1368" y1="1009" x2="1384" y2="1009" stroke="#455a64" stroke-width="2.2" marker-end="url(#ah)"/>
+<line x1="1814" y1="1009" x2="1830" y2="1009" stroke="#455a64" stroke-width="2.2" marker-end="url(#ah)"/>
+<line x1="1760" y1="945" x2="2000" y2="775" stroke="#c62828" stroke-width="2.2" stroke-dasharray="6 4" marker-end="url(#ah)"/>
+<text x="1886.0" y="854.0" font-size="11.5" fill="#c62828" text-anchor="start" font-weight="400">retry from a new angle / distance (max 2)</text>
+<line x1="2045" y1="1073" x2="2045" y2="1130" stroke="#455a64" stroke-width="2.2" marker-end="url(#ah)"/>
+<rect x="1500" y="1130" width="770" height="98" rx="9" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="1511" y="1152" font-size="16" fill="#111" text-anchor="start" font-weight="700">Output: inspection report</text>
+<text x="1511" y="1172" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">findings with severity + evidence, on a 3D map and top-down drawing; overview and close-up photos;</text>
+<text x="1511" y="1189" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">thickness numbers; coverage % per part; list of items that need a person</text>
+<rect x="30" y="1142" width="1420" height="190" rx="14" fill="none" stroke="#6a1b9a" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="44" y="1134" font-size="15" fill="#6a1b9a" text-anchor="start" font-weight="700">5. Where it runs (Arduino Ventuno Q: Qualcomm IQ8, 16 GB shared RAM, 40 TOPS NPU + STM32H5 MCU)</text>
+<rect x="46" y="1160" width="450" height="150" rx="9" fill="#ffebee" stroke="#c62828" stroke-width="2"/>
+<text x="57" y="1182" font-size="15" fill="#111" text-anchor="start" font-weight="700">STM32H5 microcontroller</text>
+<text x="57" y="1202" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">real time, under 1 ms:</text>
+<text x="57" y="1219" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">safety monitor, motor control,</text>
+<text x="57" y="1236" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">proximity ToF, IMU, CAN-FD to drives</text>
+<rect x="512" y="1160" width="450" height="150" rx="9" fill="#fff8e1" stroke="#f9a825" stroke-width="2"/>
+<text x="523" y="1182" font-size="15" fill="#111" text-anchor="start" font-weight="700">Qualcomm IQ8 application processor</text>
+<text x="523" y="1202" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">localisation, mapping, mission controller,</text>
+<text x="523" y="1219" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">cameras (3 MIPI CSI + USB), ToF, recorder;</text>
+<text x="523" y="1236" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">VLM served with llama.cpp (GGUF + mmproj)</text>
+<rect x="978" y="1160" width="458" height="150" rx="9" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="989" y="1182" font-size="15" fill="#111" text-anchor="start" font-weight="700">Fine-tuned VLM (local)</text>
+<text x="989" y="1202" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">Cosmos-Reason2-2B, LoRA, 16-bit or 4-bit GGUF</text>
+<text x="989" y="1219" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">speed on the board: NOT MEASURED yet</text>
+<text x="989" y="1236" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">(M4 Mac: 1.7 s a photo, L4 GPU: 0.6 s)</text>
+<rect x="1500" y="1248" width="770" height="84" rx="9" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+<text x="1511" y="1270" font-size="15" fill="#111" text-anchor="start" font-weight="700">Cloud helper (optional)</text>
+<text x="1511" y="1290" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">Gemini for hard or low-confidence photos, only if the link is up and images may leave the site;</text>
+<text x="1511" y="1307" font-size="12.5" fill="#37474f" text-anchor="start" font-weight="400">the robot never depends on it. Otherwise: 'needs a person'.</text></svg>

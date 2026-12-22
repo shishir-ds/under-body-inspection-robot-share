@@ -1,0 +1,11 @@
+{
+ "cells_in_roi": 4800,
+ "known_share": 0.9760416666666667,
+ "truth_blocked_share": 0.10166666666666667,
+ "free_marked_but_truth_blocked_cells": 255,
+ "free_cells": 4567,
+ "blocked_marked_but_truth_free_cells": 0,
+ "blocked_cells": 118,
+ "swept_but_truth_blocked_cells": 47,
+ "unsafe_free_share": 0.055835340486095904
+}

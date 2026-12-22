@@ -1,0 +1,7 @@
+# GPU machine (Linux, CUDA 12.x). Qwen3-VL needs a recent transformers.
+torch
+transformers>=4.57
+peft>=0.14
+accelerate
+pillow
+huggingface_hub

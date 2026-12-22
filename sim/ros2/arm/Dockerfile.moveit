@@ -1,0 +1,3 @@
+# MoveIt 2 (Jazzy) for arm-planning tests on a Mac (arm64): planning only, no simulator.
+FROM ros:jazzy-ros-base
+RUN apt-get update -qq && apt-get install -y -qq ros-jazzy-moveit ros-jazzy-moveit-py ros-jazzy-moveit-kinematics ros-jazzy-moveit-planners-ompl ros-jazzy-moveit-configs-utils ros-jazzy-robot-state-publisher ros-jazzy-xacro python3-numpy python3-scipy python3-yaml && rm -rf /var/lib/apt/lists/*

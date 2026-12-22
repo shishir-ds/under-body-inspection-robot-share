@@ -1,0 +1,24 @@
+# Defect detector settings. Everything the scripts need is here.
+data_dir: <local-path>
+work_dir: <local-path>
+real_dir: <local-path>
+
+# Apache-2.0 RT-DETR through Hugging Face transformers. Check the licence of the
+# exact weights before any commercial use (see perception/README.md).
+model: PekingU/rtdetr_r50vd
+image_hw: [640, 480]      # height, width of the network input (images are 960x720)
+epochs: 15
+batch_size: 8
+lr: 1.0e-4                # head and transformer
+lr_backbone: 1.0e-5
+weight_decay: 1.0e-4
+seed: 0
+val_frac: 0.1
+test_frac: 0.1
+bf16: true
+score_thresh: 0.3         # for drawn predictions and image-level decisions
+
+wandb:
+  enabled: true
+  project: crawler-defect-detector
+  run_name: rtdetr_r50_dataset_v4

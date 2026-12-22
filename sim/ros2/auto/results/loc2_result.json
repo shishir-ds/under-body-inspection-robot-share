@@ -1,0 +1,17 @@
+{
+ "samples": 3418,
+ "vo_messages_received": 165,
+ "path_length_m": 10.806666666666777,
+ "A_with_wheel_odometry": {
+  "final_err_m": 0.05363938575069327,
+  "rms_err_m": 0.04843977068349576,
+  "max_err_m": 0.08958670957926397,
+  "max_yaw_err_deg": 2.570466234409886
+ },
+ "B_no_wheel_odometry": {
+  "final_err_m": 0.01836546225181317,
+  "rms_err_m": 0.0508838563919683,
+  "max_err_m": 0.10077320606114643,
+  "max_yaw_err_deg": 2.570444966330416
+ }
+}

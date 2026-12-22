@@ -1,0 +1,23 @@
+{
+ "result": "TaskResult.SUCCEEDED",
+ "wall_s": 292.1035735607147,
+ "waypoints": 12,
+ "sim_s": 133.16666666700002,
+ "path_length_m": 17.251980260411326,
+ "lane_error_rms_m": 0.05069419419451406,
+ "lane_error_p90_m": 0.06546574800723835,
+ "lane_error_max_m": 0.07370562394884772,
+ "true_x_range": [
+  -2.7501592635092806,
+  0.8489964368471581
+ ],
+ "true_y_range": [
+  -0.4391825840490521,
+  0.4379970627753701
+ ],
+ "est_vs_true_max_m": 0.15021621055939466,
+ "camera_strip_coverage_pct": 59.02469135802469,
+ "est_vs_true_final_m": 0.08148322541050526,
+ "est_vs_true_rms_m": 0.07258678601806458,
+ "samples_in_blocked_cells": 0
+}

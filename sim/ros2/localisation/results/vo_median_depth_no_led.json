@@ -1,0 +1,5 @@
+{"samples":1281,"sim_seconds":27.17,"path_length_m":5.273,
+ "wheel_odom":{"final_pos_err_m":0.6648,"rms_pos_err_m":0.3167,"final_yaw_err_deg":14.88,"max_yaw_err_deg":14.88},
+ "ekf":{"final_pos_err_m":0.1447,"rms_pos_err_m":0.0971,"final_yaw_err_deg":0.387,"max_yaw_err_deg":2.14},
+ "ekf_with_vo":{"final_pos_err_m":0.0235,"rms_pos_err_m":0.0448,"final_yaw_err_deg":0.387,"max_yaw_err_deg":2.14},
+ "note":"6642 clutter prims, no LEDs, up cameras at y +-130 mm; vo ok 70 / lost 30 pairs. Copied from the run output (trajectory CSV was overwritten by the next run)."}

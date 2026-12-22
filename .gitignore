@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+# generated from crawler_v4.urdf by localsim/build_mjcf.py
+crawler_v4/model/crawler_v4_sim.urdf
+crawler_v4/model/crawler_v4_scene.xml
+crawler_v4/model/crawler_v4_inspect.xml
+# generated inspection captures (images, scan, video, logs)
+crawler_v4/outputs/inspection/
+MUJOCO_LOG.TXT
+# reference/defect videos and extracted frames (large; kept locally, not in git)
+data/
+recon/

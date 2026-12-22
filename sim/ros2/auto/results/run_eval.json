@@ -1,0 +1,45 @@
+{
+ "samples": 2287,
+ "path_length_m": 59.76174221975745,
+ "sim_s": 1338.3599999990001,
+ "phases_s": {
+  "enter": 6.61999999999999,
+  "explore": 1045.4999999999998,
+  "scan0": 13.780000000000001,
+  "sweep": 271.85999999900014,
+  "wait": 0.5999999999999943
+ },
+ "est_vs_true_rms_m": 0.030164990940081782,
+ "est_vs_true_final_m": 0.03197826450845531,
+ "collision_by_phase": {
+  "enter": 0,
+  "explore": 1,
+  "scan0": 0,
+  "sweep": 1,
+  "wait": 0
+ },
+ "first_collision_sim_s": 634.64,
+ "first_collision_pose_world": [
+  1.839115128997632,
+  -1.1630874804767384
+ ],
+ "samples_in_collision": 2,
+ "collision_share": 0.0008745080891998251,
+ "collided_with": {
+  "wheel_rear_R": 3
+ },
+ "underbody_cells_traversable": 2480,
+ "underbody_traversable_share": 0.9117647058823529,
+ "body_swept_share_of_traversable": 0.8346774193548387,
+ "upward_tof_seen_share_of_traversable": 0.7419354838709677,
+ "swept_cells_blocked_in_truth": 0,
+ "mission": {
+  "wall_s": 459.3298444747925,
+  "explore_iterations": 80,
+  "lanes_planned": 17,
+  "explore_goals": 80,
+  "explore_failed": 0,
+  "lane_goals": 17,
+  "lane_failed": 0
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "samples": 748,
+ "sim_seconds": 16.166666667,
+ "path_length_m": 3.0733307916685466,
+ "wheel_odom": {
+  "final_pos_err_m": 0.2533198345934631,
+  "rms_pos_err_m": 0.12896946278272145,
+  "final_yaw_err_deg": 8.772605946338134,
+  "max_yaw_err_deg": 9.0333529774629
+ },
+ "ekf": {
+  "final_pos_err_m": 0.09206422990900251,
+  "rms_pos_err_m": 0.06350540575077553,
+  "final_yaw_err_deg": 0.15648135539367747,
+  "max_yaw_err_deg": 2.1017082819584982
+ },
+ "ekf_with_vo": {
+  "final_pos_err_m": 0.07480138949304076,
+  "rms_pos_err_m": 0.044206768772059084,
+  "final_yaw_err_deg": 0.15648193356546686,
+  "max_yaw_err_deg": 2.1017075182512905
+ }
+}

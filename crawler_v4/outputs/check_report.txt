@@ -1,0 +1,21 @@
+links=27 joints=26 root={'base_link'} problems=none; URDF mass = 13.4 kg
+folded: highest point 75 mm (head_link); furthest forward 306 mm (front_camera_link); chassis front edge 300
+  fits cars with real clearance >= 95 mm (with a 20 mm margin)
+  folded probe tip: x=294 z=62 mm
+both halves vertical (shoulder 90, elbow 0), fully extended, head tilt 0 so the probe points up along the boom: probe tip at x=-80 z=686 mm; head axis z=656 mm
+boom horizontal, fully extended: head axis at x=514 mm (from the yaw axis 594); beyond front edge 214
+head axis envelope: z 62 to 651; reach beyond the wheels sideways 368 mm; beyond front edge 214; beyond rear edge 374
+  radius from the yaw axis (horizontal boom): 594 mm
+tilt clearance: with the tilt axis 44 mm beyond the tube end and the probe tip 30 mm from the axis, the probe clears the tube by 14 mm even facing straight back. Rotation range 540 deg.
+pitch-joint moment while pressing the probe up with 10 N at full extension (lever 0.44 m):
+   boom pitch  0 deg: 4.4 N m
+   boom pitch 30 deg: 3.8 N m
+   boom pitch 60 deg: 2.2 N m
+   boom pitch 80 deg: 0.8 N m
+   boom pitch 90 deg: 0.0 N m
+pitch-joint holding moment, boom horizontal and fully out (no probe force): about 4.4 N m (mass beyond the hinge 1.52 kg)
+total mass 13.2 kg; boom out sideways shifts the centre of mass about 61 mm; margin to wheel contact 147 mm
+robot weight 129 N: the wheels lift if the probe pushes up with about 129 N or more; planned 5 to 20 N = 4 to 15%
+shoulder holding moment, whole arm level and fully out: about 7.1 N m; plus a 10 N push at the tip: 13.0 N m
+L-shape (first half up, second half level, pointing backward; yaw 180 deg turns it to the front): head axis x=-536 (radius from yaw axis 456) z=224
+first half up, second half folded: probe tip z=436 mm (reaches into a 250 mm gap)

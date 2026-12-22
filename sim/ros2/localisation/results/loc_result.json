@@ -1,0 +1,17 @@
+{
+ "samples": 2129,
+ "sim_seconds": 57.133333334,
+ "path_length_m": 10.069989105968943,
+ "wheel_odom": {
+  "final_pos_err_m": 1.9105448635316846,
+  "rms_pos_err_m": 0.9050634461839586,
+  "final_yaw_err_deg": 32.147509189550256,
+  "max_yaw_err_deg": 32.15523101971317
+ },
+ "ekf": {
+  "final_pos_err_m": 0.2000596687649138,
+  "rms_pos_err_m": 0.12126364156671844,
+  "final_yaw_err_deg": 1.0761594047941947,
+  "max_yaw_err_deg": 2.176656677961062
+ }
+}

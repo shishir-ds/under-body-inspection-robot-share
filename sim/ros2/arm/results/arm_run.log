@@ -1,0 +1,70 @@
+[arm] stop -1.8  A_truth: targets 10 ik 4 valid 2 planned 2 true collisions 0  boxes 57
+[arm] stop -1.8  B_upcamera_map: targets 10 ik 4 valid 2 planned 2 true collisions 1  boxes 132
+[arm] stop -1.8  C_scan_unknown_free: targets 10 ik 4 valid 4 planned 4 true collisions 2  boxes 555
+[arm] stop -1.8  D_scan_unknown_blocked: targets 10 ik 4 valid 0 planned 0 true collisions 0  boxes 1135
+[arm] stop -0.9  A_truth: targets 20 ik 12 valid 8 planned 8 true collisions 0  boxes 55
+[arm] stop -0.9  B_upcamera_map: targets 20 ik 12 valid 10 planned 8 true collisions 2  boxes 156
+[arm] stop -0.9  C_scan_unknown_free: targets 20 ik 12 valid 8 planned 8 true collisions 5  boxes 804
+[arm] stop -0.9  D_scan_unknown_blocked: targets 20 ik 12 valid 0 planned 0 true collisions 0  boxes 1503
+[arm] stop 0.0  A_truth: targets 30 ik 20 valid 14 planned 14 true collisions 0  boxes 34
+[arm] stop 0.0  B_upcamera_map: targets 30 ik 20 valid 18 planned 16 true collisions 10  boxes 62
+[arm] stop 0.0  C_scan_unknown_free: targets 30 ik 20 valid 16 planned 16 true collisions 13  boxes 333
+[arm] stop 0.0  D_scan_unknown_blocked: targets 30 ik 20 valid 0 planned 0 true collisions 0  boxes 599
+{
+ "A_truth": {
+  "n_targets": 30,
+  "ik_ok": 20,
+  "goal_valid": 14,
+  "plan_ok": 14,
+  "truth_collision": 0,
+  "n_boxes": [
+   57,
+   55,
+   34
+  ],
+  "planning_time_s_median": 0.0445511005,
+  "min_true_clearance_m_median": 0.022847769299922376
+ },
+ "B_upcamera_map": {
+  "n_targets": 30,
+  "ik_ok": 20,
+  "goal_valid": 18,
+  "plan_ok": 16,
+  "truth_collision": 10,
+  "n_boxes": [
+   132,
+   156,
+   62
+  ],
+  "planning_time_s_median": 0.030270906,
+  "min_true_clearance_m_median": -0.03322658306231066
+ },
+ "C_scan_unknown_free": {
+  "n_targets": 30,
+  "ik_ok": 20,
+  "goal_valid": 16,
+  "plan_ok": 16,
+  "truth_collision": 13,
+  "n_boxes": [
+   555,
+   804,
+   333
+  ],
+  "planning_time_s_median": 0.033053134,
+  "min_true_clearance_m_median": -0.06677658708525519
+ },
+ "D_scan_unknown_blocked": {
+  "n_targets": 30,
+  "ik_ok": 20,
+  "goal_valid": 0,
+  "plan_ok": 0,
+  "truth_collision": 0,
+  "n_boxes": [
+   1135,
+   1503,
+   599
+  ],
+  "planning_time_s_median": null,
+  "min_true_clearance_m_median": null
+ }
+}

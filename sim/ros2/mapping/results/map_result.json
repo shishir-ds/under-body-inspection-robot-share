@@ -1,0 +1,21 @@
+{
+ "frames": 136,
+ "voxel_m": 0.01,
+ "depth_noise": 0.01,
+ "true_pose": {
+  "voxels": 32693,
+  "accuracy_median_m": 0.0049999999999999975,
+  "accuracy_p90_m": 0.005000000000000157,
+  "share_within_2cm": 0.9998164744746582,
+  "coverage_samples": 1072,
+  "coverage_within_2cm": 0.875
+ },
+ "est_pose": {
+  "voxels": 32771,
+  "accuracy_median_m": 0.0049999999999999975,
+  "accuracy_p90_m": 0.014999999999999965,
+  "share_within_2cm": 0.9457141985291874,
+  "coverage_samples": 1072,
+  "coverage_within_2cm": 0.8628731343283582
+ }
+}

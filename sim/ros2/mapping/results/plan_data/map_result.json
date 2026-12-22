@@ -1,0 +1,32 @@
+{
+ "frames": 143,
+ "voxel_m": 0.01,
+ "depth_noise": 0.01,
+ "true_pose": {
+  "voxels": 19146,
+  "accuracy_median_m": 0.0049999999999999975,
+  "accuracy_p90_m": 0.005000000000000018,
+  "share_within_2cm": 1.0,
+  "coverage_samples": 716,
+  "coverage_within_2cm": 0.8337988826815642
+ },
+ "est_pose": {
+  "voxels": 19149,
+  "accuracy_median_m": 0.0049999999999999975,
+  "accuracy_p90_m": 0.014473465158738867,
+  "share_within_2cm": 0.9527390464254009,
+  "coverage_samples": 716,
+  "coverage_within_2cm": 0.7905027932960894
+ },
+ "planning_grid": {
+  "cells": 1008000,
+  "occupied_cells": 4394,
+  "known_free_cells": 7382,
+  "unknown_share_of_strip": 0.9883174603174603,
+  "samples": 3000,
+  "dist_abs_err_median_m": 0.008372226577584716,
+  "dist_abs_err_p90_m": 0.022792065868703214,
+  "grid_overestimates_by_over_2cm": 0.030333333333333334,
+  "grid_underestimates_by_over_2cm": 0.093
+ }
+}

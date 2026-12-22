@@ -1,0 +1,23 @@
+poses swept: 1425; box pairs tested per pose: 162
+
+Self-collisions (link pair: number of poses, first example shoulder/elbow/telescope mm/tilt):
+  base_link vs probe_sleeve_link: 8 poses, e.g. (0, 0, 0.0, -150)
+  base_link vs probe_plunger_link: 8 poses, e.g. (0, 0, 0.0, -150)
+  base_link vs thermal_link: 3 poses, e.g. (0, 0, 0.0, -120)
+
+Floor strikes (arm link below z=0): 19 poses without a coupling rule, 0 with shoulder + elbow <= 180 deg
+
+Joint direction checks (head axis, from folded):
+  shoulder +30 deg: z +172 mm (expect up)
+  elbow +30 deg:    z +99 mm (expect up)
+  telescope +50 mm: x +100 mm (expect +100 because two stages move together)
+  yaw +90 deg:      y +344 mm (expect positive, counter-clockwise seen from above)
+  tilt +90 deg:     probe tip z +30 mm (expect up)
+
+Yaw sweep (turning the whole arm), head tilt 0, checking arm links against the base cameras:
+  shoulder  0 deg: clear of the cameras at every yaw
+  shoulder  5 deg: clear of the cameras at every yaw
+  shoulder 10 deg: clear of the cameras at every yaw
+  shoulder 15 deg: clear of the cameras at every yaw
+  shoulder 20 deg: clear of the cameras at every yaw
+  shoulder 30 deg: clear of the cameras at every yaw
